@@ -1,21 +1,65 @@
-MIT License
+RedAlertAlarmWatch Personal and Non-Commercial Use License
+Version 1.0 - December 2026
 
-Copyright (c) 2026 marklt1
+Copyright (c) 2026 Hoagesoft
+All rights reserved except as expressly granted below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. Permission for personal use
+The copyright holder grants each individual a non-exclusive, worldwide,
+royalty-free permission to download, copy, run, study, and modify the
+RedAlertAlarmWatch software solely for that individual's own personal,
+non-commercial use, including use in a personal residence or hobby project.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. Non-commercial sharing
+You may share unmodified copies of the software, or your modifications, with
+other individuals solely for their personal, non-commercial use, provided
+that you include this license and copyright notice with every copy, clearly
+identify any files you changed, and do not sell the software or charge
+anything for the copies. A recipient gets permission under these same terms
+from the original copyright holder.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. Commercial use prohibited without separate permission
+No permission is granted to sell, license for a fee, rent, bundle with a
+paid product or service, use as part of a business's operations, provide
+paid installation/support involving the software, or otherwise exploit the
+software for commercial advantage. This restriction applies even if the
+business use is internal or the customer is not charged specifically for
+the software. Contact the copyright holder for separate written permission
+for any commercial use.
+
+4. No trademark or third-party rights
+This license does not grant rights to any trademarks, branding, patents,
+third-party software, images, documentation, or hardware designs that are
+expressly identified as separately licensed. You are responsible for
+complying with the terms of all third-party components.
+
+5. Safety limitation
+This software is an experimental, supplementary do-it-yourself sound
+monitoring project. It is NOT a certified smoke, fire, carbon monoxide,
+gas, water, security or life-safety detection system, nor an emergency
+monitoring or dispatch service. It may miss alarms, report false alarms,
+or fail to send notifications. Do not replace required certified alarms or
+rely on this software as the sole means of detecting hazards or obtaining
+emergency assistance. Maintain and test your existing alarms.
+
+6. Disclaimer of warranties and liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" AND "AS AVAILABLE," WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+ACCURACY, RELIABILITY AND NON-INFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED
+BY LAW, THE COPYRIGHT HOLDER AND CONTRIBUTORS WILL NOT BE LIABLE FOR ANY
+CLAIM, LOSS, DAMAGE OR OTHER LIABILITY ARISING FROM USE OF THIS SOFTWARE,
+EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+7. Termination
+The permissions under this license automatically terminate if you violate
+its conditions. You may receive permission again if the copyright holder
+expressly reinstates it in writing.
+
+8. Other rights reserved
+All rights not expressly granted remain with the copyright holder.
+
+This is a custom, source-available, personal/non-commercial license, NOT an
+OSI-approved open-source license. It has not been legally reviewed. Before
+publication, replace the copyright holder placeholder and obtain legal
+review if enforceability or commercial licensing is important.
