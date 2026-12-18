@@ -2,7 +2,7 @@
 
 **Don't replace your alarms. Teach Red Alert to listen for them.**
 
-Red Alert Alarm Watcher is a DIY, Wi-Fi-connected audio monitoring project built on the **Raspberry Pi Pico 2 W**. It listens for compatible audible alarm patterns and can send an email notification when it recognizes one. It is designed to add another opportunity to respond when an existing alarm sounds and nobody is nearby to hear it.
+Red Alert Alarm Watcher is a **source-available, personal/non-commercial-use** DIY, Wi-Fi-connected audio monitoring project built on the **Raspberry Pi Pico 2 W**. It listens for compatible audible alarm patterns and can send an email notification when it recognizes one. It is designed to add another opportunity to respond when an existing alarm sounds and nobody is nearby to hear it.
 
 > [!IMPORTANT]
 > **This is supplemental DIY monitoring, not a certified life-safety product.** It does not sense smoke, carbon monoxide, gas, or water directly, cannot prevent or extinguish a fire, and must not replace required certified detectors or professional monitoring. Detection and delivery may fail; test the full setup regularly.
@@ -115,4 +115,9 @@ Ideas, bug reports, and suggestions for additional *audible* alarm patterns are 
 
 ## License
 
-**To be determined.** A license should be selected and added as a `LICENSE` file before others are invited to reuse or redistribute the source code. The repository being public does not, by itself, grant a software reuse license.
+**RedAlertAlarmWatch Personal and Non-Commercial Use License, Version 1.0.** See the [LICENSE](LICENSE) file for the complete terms.
+
+- **Permitted:** individuals may download, run, study, modify, and share this software for their own personal, non-commercial projects, subject to the license conditions and required attribution.
+- **Not permitted without separate written permission:** selling the software, bundling it with paid products or services, paid installations/support, or other commercial or business use, including internal business operations.
+- **All other rights reserved.** The project is **source-available**, not OSI-approved open-source software. A public repository does not change the license restrictions.
+- **No warranty or certified safety function:** this experimental project is provided without warranties, and must not replace certified alarms or emergency monitoring.
