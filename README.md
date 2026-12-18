@@ -73,21 +73,6 @@ Additional supplies include connecting wire, power, mounting hardware, and an op
 
 The actual firmware release, wiring diagrams, configuration files, and installation instructions should be added to this repository alongside the source code. **This README is an overview, not a substitute for validated installation instructions.**
 
-## Suggested repository layout
-
-```text
-RedAlertAlarmWatch/
-├── README.md
-├── LICENSE                  # if a license is chosen
-├── .gitignore
-├── src/                     # Pico 2 W MicroPython firmware
-├── docs/                    # build, wiring, setup, and Sound Wizard guides
-├── images/                  # product and interface screenshots
-└── enclosure/               # 3D printing files, if shared
-```
-
-The folders above are a suggested organization, **not** a statement that those files have already been published.
-
 ## Privacy and security
 
 - Do **not** commit Wi-Fi passwords, SMTP credentials, Gmail app passwords, access tokens, or personal email addresses.
